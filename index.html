@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechNest</title>
+    <link rel="Icon" type="image/png" href="assets/bag.png">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <section class="home" id="home">
+      <header class="myheader">
+        <div class="logo-switch">
+          <img src="assets/logo.gif" class="logo-img" alt="Logo" />
+          <div class="text-shine logo-text">TechNest</div>
+        </div>
+
+        <nav id="main-menu" class="nav-menu">
+          <a href="#home">Home</a>
+          <a href="#shop-section" class="active">Shop</a>
+          <a href="#contact" class="active">About</a>
+          <a href="#contact "><i class="fas fa-user"></i></a>
+
+          <a
+            href="javascript:void(0);"
+            onclick="openCart()"
+            style="cursor: pointer"
+          >
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count" class="cart-count-badge">0</span>
+          </a>
+        </nav>
+
+        <div
+          id="menu-toggle"
+          class="hamburger"
+          aria-label="Toggle Menu"
+          role="button"
+          tabindex="0"
+        >
+          <i class="fas fa-bars"></i>
+        </div>
+      </header>
+
+      <!-- home section -->
+
+      <section class="space home section-spacing">
+        <main class="my-page">
+          <!-- 🧍 Hero Section -->
+          <div class="hero1">
+            <div class="main-heading">
+              <h1>OUR PRODUCTS ARE GREAT.</h1>
+              <p>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                Eligendi debitis voluptas nostrum corrupti inventore, quod
+                veritatis ipsam adipisci, odit aspernatur et consequatur
+                voluptatibus ad blanditiis quaerat, eum neque quia in
+                doloremque. Quasi nulla non magnam, temporibus debitis quae
+                dolor eaque dolores quisquam eveniet libero vero quaerat quod
+                culpa quas voluptates.
+              </p>
+              <a href="#shop-section" class="main-button">Shop</a>
+            </div>
+
+            <div class="center-space">
+              <div id="phone-3d-wrapper">
+                <img
+                  src="assets/main33_enhanced.png"
+                  alt="3D Phone"
+                  id="phone-3d-img"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- 📦 Features Section -->
+        </main>
+      </section>
+    </section>
+
+    <!-- product section -->
+    <!-- 🛍 Product Section -->
+    <section id="shop-section" class="space section-spacing">
+      <!-- 📱 Mobile Phones -->
+      <h1 class="pro-h">Mobile Phone</h1>
+      <div class="mobile-p">
+        <div class="div-watches">
+          <img src="assets/product-item1.jpg" alt="Apple iPhone 13 Pro" />
+          <h3>Apple iPhone 13 Pro</h3>
+          <button
+            class="cart-btn"
+            data-title="Apple iPhone 13 Pro - 128GB (Graphite)"
+            data-image="assets/product-item1.jpg"
+            data-price="79999"
+          >
+            Buy Now
+          </button>
+        </div>
+
+        <div class="div-watches mobile">
+          <img src="assets/product-item4.jpg" alt="iPhone 11 Pro Max" />
+          <h3>iPhone 11 Pro Max</h3>
+          <button
+            class="cart-btn"
+            data-title="iPhone 11 Pro Max - Black (Triple Camera)"
+            data-image="assets/product-item4.jpg"
+            data-price="99999"
+          >
+            Buy Now
+          </button>
+        </div>
+
+        <div class="div-watches mobile">
+          <img src="assets/phone7.jpg" alt="Samsung Galaxy S24 Ultra" />
+          <h3>Samsung Galaxy S24 Ultra</h3>
+          <button
+            class="cart-btn"
+            data-title="Samsung Galaxy S24 Ultra"
+            data-image="assets/phone7.jpg"
+            data-price="129999"
+          >
+            Buy Now
+          </button>
+        </div>
+<!-- 
+        <div class="div-watches mobile">
+          <img src="assets/phone6.jpg" alt="Samsung Galaxy F05" />
+          <h3>Samsung Galaxy F05</h3>
+          <button
+            class="cart-btn"
+            data-title="Samsung Galaxy F05"
+            data-image="assets/phone6.jpg"
+            data-price="7999"
+          >
+            Buy Now
+          </button>
+        </div> -->
+
+        <div class="div-watches mobile">
+          <img src="assets/phone.jpg" alt="Samsung Galaxy A16 5G" />
+          <h3>Samsung Galaxy A16 5G</h3>
+          <button
+            class="cart-btn"
+            data-title="Samsung Galaxy A16 5G"
+            data-image="assets/phone.jpg"
+            data-price="19499"
+          >
+            Buy Now
+          </button>
+        </div>
+      </div>
+
+      <!-- ⌚ Smart-Watch -->
+      <h1 class="pro-h">Smart-Watch</h1>
+      <div class="mobile-p">
+        <div class="div-watches">
+          <img
+            src="assets/product-watch-item9.jpg"
+            alt="Apple Watch Nike Series 9"
+          />
+          <h3>Apple Watch Nike (Series 9)</h3>
+          <button
+            class="cart-btn"
+            data-title="Apple Watch Nike (Series 9)"
+            data-image="assets/product-watch-item8.jpg"
+            data-price="44900"
+          >
+            Buy Now
+          </button>
+        </div>
+
+        <div class="div-watches">
+          <img
+            src="assets/product-watch-item8.jpg"
+            alt="Apple Watch Nike Series 9"
+          />
+          <h3>Apple Watch Nike (Series 9)</h3>
+          <button
+            class="cart-btn"
+            data-title="Apple Watch Nike (Series 9)"
+            data-image="assets/product-watch-item8.jpg"
+            data-price="44900"
+          >
+            Buy Now
+          </button>
+        </div>
+
+        <div class="div-watches">
+          <img src="assets/produc-watch-item6.jpg" alt="Apple Watch SE" />
+          <h3>Apple Watch SE (2nd Gen) - Rose Gold with White Sport Band</h3>
+          <button
+            class="cart-btn"
+            data-title="Apple Watch SE (2nd Gen) - Rose Gold with White Sport Band"
+            data-image="assets/produc-watch-item6.jpg"
+            data-price="28900"
+          >
+            Buy Now
+          </button>
+        </div>
+      </div>
+
+      <!-- 🆕 Latest Product -->
+
+      <h1 class="pro-h">Latest Product</h1>
+      <div class="mobile-p">
+        <div class="div-watches">
+          <img src="assets/post-item-latest1.jpg" alt="Sony PS4" />
+          <h3>
+            Sony PlayStation 4 (PS4) Slim 1TB Console - Glacier White
+            (Pre-Owned)
+          </h3>
+          <button
+            class="cart-btn"
+            data-title="Sony PlayStation 4 (PS4) Slim 1TB Console - Glacier White (Pre-Owned)"
+            data-image="assets/post-item-latest1.jpg"
+            data-price="22500"
+          >
+            Buy Now
+          </button>
+        </div>
+
+        <div class="div-watches">
+          <img src="assets/post-item-latest 3.jpg" alt="Vintage Camera" />
+          <h3>Vintage Reflekta II TLR Film Camera (Collectible)</h3>
+          <button
+            class="cart-btn"
+            data-title="Vintage Reflekta II TLR Film Camera (Collectible)"
+            data-image="assets/post-item-latest 3.jpg"
+            data-price="8500"
+          >
+            Buy Now
+          </button>
+        </div>
+
+        <div class="div-watches">
+          <img src="assets/post-item-latest 2.jpg" alt="Redmi Earbuds" />
+          <h3>Redmi True Wireless Earbuds 4</h3>
+          <button
+            class="cart-btn"
+            data-title="Redmi True Wireless Earbuds 4"
+            data-image="assets/post-item-latest 2.jpg"
+            data-price="1499"
+          >
+            Buy Now
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🪟 Product Detail Modal -->
+    <div id="product-modal" class="modal">
+      <div class="modal-content">
+        <span onclick="closeModal()" class="close-btn">×</span>
+        <img id="modal-image" src="" class="modal-image" />
+        <h3 id="modal-title"></h3>
+        <p id="modal-price"></p>
+        <button onclick="addToCart()" class="buy-now-btn add-to-cart-btn">
+          Add to Cart
+        </button>
+      </div>
+    </div>
+
+    <!-- 🛒 Cart Drawer -->
+    <div id="cart-drawer" class="cart-drawer">
+      <h2>Your Cart</h2>
+      <ul id="cart-items" class="cart-items"></ul>
+      <p><strong>Total:</strong> ₹<span id="total-price">0</span></p>
+
+      <button onclick="confirmOrder()" class="confirm-order-btn">
+        Confirm Order
+      </button>
+      <button onclick="closeCart()" class="close-cart-btn">Close</button>
+    </div>
+
+    <!-- 🛒 Cart Icon
+    <a
+      href="javascript:void(0);"
+      onclick="openCart()"
+      class="cart-icon"
+      style="position: relative"
+    >
+      <i class="fas fa-shopping-cart"></i>
+      <span id="cart-count" class="cart-badge">0</span> -->
+      <!-- ADD THIS -->
+    </a>
+
+    <section class="section-spacing">
+      <div class="hero2">
+        <div class="card3D">
+          <div class="card-content">
+            <i class="fas fa-shipping-fast"></i>
+            <h3>Free Delivery</h3>
+            <p>Consectetur adipi elit lorem ipsum dolor sit amet.</p>
+          </div>
+        </div>
+
+        <div class="card3D">
+          <div class="card-content">
+            <i class="fas fa-certificate"></i>
+            <h3>Quality Guarantee</h3>
+            <p>Dolor sit amet lorem ipsum consectetur adipi elit.</p>
+          </div>
+        </div>
+
+        <div class="card3D">
+          <div class="card-content">
+            <i class="fas fa-tags"></i>
+            <h3>Daily Offers</h3>
+            <p>Amet consectetur adipi elit lorem ipsum dolor sit.</p>
+          </div>
+        </div>
+
+        <div class="card3D">
+          <div class="card-content">
+            <i class="fas fa-lock"></i>
+            <h3>100% Secure Payment</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipi elit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- contec section -->
+    <section class="space tab-section section-spacing">
+      <div class="tab-content">
+        <!-- About Section -->
+        <div id="about" class="tab-pane active about-section">
+          <h2>About TechNest</h2>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus
+            eligendi voluptate minus? Ipsa eveniet minima nihil perspiciatis
+            unde, nulla saepe cumque ipsum reiciendis! Aspernatur ad cumque
+            magnam, maiores quibusdam quis?
+          </p>
+          <img src="assets/about.jpg" alt="About TechNest" class="about-img" />
+        </div>
+
+        <!-- Contact Section -->
+        <div id="contact" class="tab-pane contact-section">
+          <div class="contact-space">
+            <form class="contact-form" id="contact-form">
+              <h3><i class="fas fa-paper-plane"></i> Send a Message</h3>
+              <input type="text" placeholder="Your Name" required />
+              <input type="email" placeholder="Your Email" required />
+              <textarea placeholder="Your Message..." required></textarea>
+              <button type="submit">Send</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <!-- 🧭 Company Info -->
+        <div class="footer-section">
+          <h3>About Us</h3>
+          <p>
+            Your one-stop shop for mobile phones, smartwatches, and latest
+            gadgets. Quality and customer satisfaction guaranteed.
+          </p>
+        </div>
+
+        <!-- 🔗 Quick Links -->
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop-section">Shop</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#my">About</a></li>
+          </ul>
+        </div>
+
+        <!-- 📞 Contact Info -->
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <ul>
+            <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+            <li><i class="fas fa-envelope"></i> support@example.com</li>
+            <li><i class="fas fa-map-marker-alt"></i> Mumbai, India</li>
+          </ul>
+        </div>
+
+        <!-- 🌐 Social Links -->
+        <div class="footer-section">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🔚 Copyright -->
+      <div class="footer-bottom">
+        <p>&copy; 2025 YourStore. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <script src="index.js"></script>
+  </body>
+</html>
